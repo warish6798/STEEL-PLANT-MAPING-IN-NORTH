@@ -1,0 +1,93 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "719b2cd8-07f9-4bf4-b1bd-56902e805ed4",
+   "metadata": {},
+   "source": [
+    "📍 Plant Location Mapping using OpenStreetMap (OSM)\n",
+    "\n",
+    "This project visualizes plant locations across India using Python and OpenStreetMap (OSM).\n",
+    "Plant coordinates (latitude & longitude) are plotted as interactive markers on an OSM basemap and exported as an HTML map for easy sharing and validation.\n",
+    "\n",
+    "\n",
+    "🔧 Tools & Libraries Used\n",
+    "\n",
+    "Python\n",
+    "\n",
+    "pandas – data handling\n",
+    "\n",
+    "folium – interactive mapping\n",
+    "\n",
+    "OpenStreetMap (OSM) – basemap tiles\n",
+    "\n",
+    "📂 Input Data\n",
+    "\n",
+    "The input dataset is an Excel file containing plant details with geographic coordinates.\n",
+    "\n",
+    "Required Columns\n",
+    "\n",
+    "Plant Name\n",
+    "\n",
+    "Address\n",
+    "\n",
+    "District\n",
+    "\n",
+    "State\n",
+    "\n",
+    "Latitude (decimal degrees)\n",
+    "\n",
+    "Longitude (decimal degrees)\n",
+    "\n",
+    "Example:\n",
+    "\n",
+    "Plant Name\tDistrict\tState\tLatitude\tLongitude\n",
+    "ABC Industries\tSamba\tJammu & Kashmir\t32.64\t74.93\n",
+    "\n",
+    "\n",
+    "🚀 How It Works\n",
+    "\n",
+    "Read plant data from Excel\n",
+    "\n",
+    "Clean column names and validate coordinates\n",
+    "\n",
+    "Create an interactive map using Folium\n",
+    "\n",
+    "Plot plant locations as markers\n",
+    "\n",
+    "Export the map as an HTML file\n",
+    "\n",
+    "🗺️ Output\n",
+    "\n",
+    "plant_location_map.html\n",
+    "\n",
+    "Interactive OSM-based map\n",
+    "\n",
+    "Clickable plant markers with details\n",
+    "\n",
+    "Can be opened in any web browser"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
